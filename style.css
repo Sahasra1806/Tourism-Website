@@ -1,0 +1,82 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    transition: 0.4s;
+}
+
+/* Hero */
+
+.hero {
+    height: 90vh;
+
+    background: url("https://images.unsplash.com/photo-1524492412937-b28074a5d7da")
+        center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero-content {
+    background: rgba(0,0,0,0.5);
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    margin: 20px 0;
+}
+
+/* Cards */
+
+.card {
+    transition: 0.3s;
+    border: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* Footer */
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Dark Theme */
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode .card {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark-mode footer {
+    background-color: black;
+}
